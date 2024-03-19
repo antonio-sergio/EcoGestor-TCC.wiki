@@ -58,6 +58,6 @@ Exemplo de resposta:
 ![Captura de tela 2023-03-03 233816](https://github.com/antonio-sergio/EcoGestor-TCC/assets/74938988/2c1dfddf-702f-4e9d-9acf-1b33e6aa47d0)
 
 ![Modelo conceitual](https://github.com/antonio-sergio/EcoGestor-TCC/assets/74938988/63d95b36-0730-415d-bbf8-205f5a339577)
-![Meu Diagrama](./src/assets/images/calendar.png)
+![Meu Diagrama](./src/assets/images/avatar_1.png)
 
 
