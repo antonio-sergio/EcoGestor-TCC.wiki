@@ -22,6 +22,8 @@ Authorization: Bearer SEU_TOKEN_DE_ACESSO
 #### `GET /recurso1`
 Descrição: Retorna uma lista de recursos 1.
 
+![Meu Diagrama](./src/assets/images/avatar_1.png)
+
 Parâmetros de consulta:
 - `filtro`: (opcional) Filtro para aplicar à lista de recursos.
 
